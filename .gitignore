@@ -221,3 +221,9 @@ __marimo__/
 
 # Modelos entrenados (se regeneran al ejecutar los notebooks)
 *.keras
+
+# Datos del desafío 4 (se descargan al ejecutar el notebook)
+desafio-4/spa-eng/
+desafio-4/spa-eng.zip
+desafio-4/gloveembedding.pkl
+desafio-4/datos_traductor.pkl
